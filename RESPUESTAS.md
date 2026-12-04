@@ -1,0 +1,7 @@
+- a. fork: es para revisar el repositorio de otra persona y crea una rama aparte
+- clone: es para clonar el repositorio si desea trabajar el proyecto
+- rama: es una rama aparte de la main para no modificar la rama madre que es main
+- b. git revert es cuando quieres revertir un commit y git reset para actualizar el commit
+- c. sigue la version 1.3.0 agregando una funcionalidad y version 1.3.1 si se corrige un error
+- d. un PR sirve para que se haga un preview de lo que se modifico y es esencial de que otra persona lo mire para saber si las modificaciones de este son correctas
+- e. los archivos que no se deben subir es datos.env  porque son algunas credenciales priv y se evita con el .env 
